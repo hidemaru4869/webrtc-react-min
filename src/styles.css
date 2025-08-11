@@ -1,0 +1,94 @@
+:root {
+    color-scheme: light dark;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    line-height: 1.5;
+}
+
+h1 {
+    font-size: 1.25rem;
+    margin: 0 0 12px;
+}
+
+.wrap {
+    display: grid;
+    gap: 16px;
+    max-width: 1000px;
+    margin-inline: auto;
+}
+
+.card {
+    border: 1px solid #8883;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #8884;
+    cursor: pointer;
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.ok {
+    color: #0a7;
+    font-weight: 600;
+}
+
+.log {
+    white-space: pre-wrap;
+    background: #00000008;
+    padding: 8px;
+    border-radius: 8px;
+    min-height: 40px;
+}
+
+.chat {
+    display: grid;
+    gap: 8px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #8884;
+}
+
+.hint {
+    font-size: .9rem;
+    opacity: .75;
+}
+
+svg {
+    max-width: 100%;
+    height: auto;
+}
+
+kbd {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: #00000010;
+    padding: 0 6px;
+    border-radius: 6px;
+    border: 1px solid #0002;
+}
